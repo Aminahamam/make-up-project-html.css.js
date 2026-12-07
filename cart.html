@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Glamora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-title="cartTitle">
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-spa"></i><span>Glamora<small data-i18n="tag">Makeup Store</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="index.html#categories" data-i18n="categories">Categories</a></li>
+            <li><a href="shop.html" data-i18n="products">Products</a></li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            <li><a href="faq.html" data-i18n="faq">FAQ</a></li>
+        </ul>
+        <div class="nav-right">
+            <select id="language" aria-label="Language">
+                <option value="en">EN</option>
+                <option value="fr">FR</option>
+                <option value="ar">AR</option>
+            </select>
+            <a class="search-link" href="shop.html#productSearch" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a class="account-link" href="account.html" aria-label="My Account" data-i18n-aria-label="accountTitle"><i class="fa-regular fa-user"></i></a>
+            <div class="cart"><a href="cart.html" aria-label="Shopping Cart" data-i18n-aria-label="cartTitle"><i class="fa-solid fa-cart-shopping"></i></a><span data-cart-count aria-live="polite">0</span></div>
+            <i class="fa-solid fa-bars menu" id="menu"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div>
+        <p class="subtitle" data-i18n="cartEyebrow">YOUR GLAMORA BAG</p>
+        <h1 data-i18n="cartTitle">Shopping Cart</h1>
+    </div>
+</section>
+
+<main class="cart-page-container">
+    <section class="cart-products">
+        <p id="cartEmpty" class="checkout-note" hidden data-i18n="cartEmpty">Your cart is empty. Browse the shop to find your favorites.</p>
+        <ul id="cartItems" class="cart-items-list"></ul>
+        <a href="shop.html" class="cart-continue-link" data-i18n="continueShopping">Continue shopping</a>
+    </section>
+    <section class="checkout-summary cart-summary">
+        <h2 data-i18n="orderSummary">Order summary</h2>
+        <div class="checkout-item"><span data-i18n="subtotal">Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+        <div class="checkout-item" id="cartDelivery"><span data-i18n="delivery">Delivery</span><span>$5.00</span></div>
+        <div class="checkout-total"><span data-i18n="total">Total</span><span id="cartTotal">$5.00</span></div>
+        <a id="cartCheckout" href="checkout.html" class="btn" data-i18n="proceedCheckout">Proceed to checkout</a>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-bottom">
+        <p data-i18n="copyright">© 2025 Glamora. All rights reserved.</p>
+        <div class="payments">VISA <span>●●</span> PayPal <i class="fa-brands fa-apple"></i> Pay</div>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

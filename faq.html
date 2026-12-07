@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Glamora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-title="faqTitle">
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-spa"></i><span>Glamora<small data-i18n="tag">Makeup Store</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="index.html#categories" data-i18n="categories">Categories</a></li>
+            <li><a href="shop.html" data-i18n="products">Products</a></li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            <li><a class="active" href="faq.html" data-i18n="faq">FAQ</a></li>
+        </ul>
+        <div class="nav-right">
+            <select id="language" aria-label="Language">
+                <option value="en">EN</option>
+                <option value="fr">FR</option>
+                <option value="ar">AR</option>
+            </select>
+            <a class="search-link" href="shop.html#productSearch" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a class="account-link" href="account.html" aria-label="My Account" data-i18n-aria-label="accountTitle"><i class="fa-regular fa-user"></i></a>
+            <div class="cart"><a href="cart.html" aria-label="Shopping Cart" data-i18n-aria-label="cartTitle"><i class="fa-solid fa-cart-shopping"></i></a><span data-cart-count aria-live="polite">0</span></div>
+            <i class="fa-solid fa-bars menu" id="menu"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div>
+        <p class="subtitle" data-i18n="faqEyebrow">HELP & SUPPORT</p>
+        <h1 data-i18n="faqTitle">Frequently Asked Questions</h1>
+        <p data-i18n="faqIntro">Quick answers about shopping with Glamora.</p>
+    </div>
+</section>
+
+<main class="faq-container">
+    <details class="faq-item">
+        <summary data-i18n="faqCartQuestion">How do I add products to my cart?</summary>
+        <p data-i18n="faqCartAnswer">Choose Add to Cart on a product. The cart badge shows the total number of items.</p>
+    </details>
+    <details class="faq-item">
+        <summary data-i18n="faqEditQuestion">Can I change quantities or remove items?</summary>
+        <p data-i18n="faqEditAnswer">Open your cart to increase or decrease quantities, or remove a product before checkout.</p>
+    </details>
+    <details class="faq-item">
+        <summary data-i18n="faqDeliveryQuestion">How much is delivery?</summary>
+        <p data-i18n="faqDeliveryAnswer">Delivery is currently $5 per order.</p>
+    </details>
+    <details class="faq-item">
+        <summary data-i18n="faqPaymentQuestion">Which payment method is available?</summary>
+        <p data-i18n="faqPaymentAnswer">Cash on delivery is currently available at checkout.</p>
+    </details>
+    <details class="faq-item">
+        <summary data-i18n="faqAccountQuestion">Where can I see my account and previous orders?</summary>
+        <p data-i18n="faqAccountAnswer">Open My Account from the user icon. Use the same email address to view the profile and matching order history saved in this browser.</p>
+    </details>
+    <details class="faq-item">
+        <summary data-i18n="faqContactQuestion">How can I contact Glamora?</summary>
+        <p data-i18n="faqContactAnswer">Visit the Contact page and send us a message using the contact form.</p>
+    </details>
+</main>
+
+<footer>
+    <div class="footer-bottom">
+        <p data-i18n="copyright">© 2025 Glamora. All rights reserved.</p>
+        <div class="payments">VISA <span>●●</span> PayPal <i class="fa-brands fa-apple"></i> Pay</div>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

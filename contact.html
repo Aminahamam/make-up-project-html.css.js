@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Glamora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-title="contactTitle">
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-spa"></i><span>Glamora<small>Makeup Store</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="index.html#categories" data-i18n="categories">Categories</a></li>
+            <li><a href="shop.html" data-i18n="products">Products</a></li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a class="active" href="contact.html" data-i18n="contact">Contact</a></li>
+            <li><a href="faq.html" data-i18n="faq">FAQ</a></li>
+        </ul>
+        <div class="nav-right">
+            <select id="language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">AR</option></select>
+            <a class="search-link" href="shop.html#productSearch" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a><a class="account-link" href="account.html" aria-label="My Account" data-i18n-aria-label="accountTitle"><i class="fa-regular fa-user"></i></a>
+            <div class="cart"><a href="cart.html" aria-label="Shopping Cart" data-i18n-aria-label="cartTitle"><i class="fa-solid fa-cart-shopping"></i></a><span data-cart-count aria-live="polite">0</span></div>
+            <i class="fa-solid fa-bars menu" id="menu"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div><p class="subtitle" data-i18n="contactEyebrow">WE ARE HERE TO HELP</p><h1 data-i18n="contactTitle">Contact Us</h1><p data-i18n="contactIntro">Send us a message and our team will reply soon.</p></div>
+</section>
+
+<main class="contact-page">
+    <div class="contact-container">
+        <aside class="contact-details">
+            <h2 data-i18n="getInTouch">Get in Touch</h2>
+            <p><i class="fa-solid fa-location-dot"></i> Casablanca, Morocco</p>
+            <p><i class="fa-solid fa-phone"></i> <a href="tel:+212707355807">+212 707355807</a></p>
+            <p><i class="fa-solid fa-envelope"></i> <a href="mailto:hamamamina35@gmail.com">hamamamina35@gmail.com</a></p>
+        </aside>
+        <form class="contact-form" id="contactForm">
+            <input type="text" name="name" data-i18n-placeholder="namePlaceholder" placeholder="Your name" required>
+            <input type="email" name="email" data-i18n-placeholder="emailPlaceholder" placeholder="Your email" required>
+            <input type="text" name="subject" data-i18n-placeholder="subjectPlaceholder" placeholder="Subject" required>
+            <textarea name="message" data-i18n-placeholder="messagePlaceholder" placeholder="Your message" required></textarea>
+            <button type="submit" class="btn" data-i18n="sendMessage">Send Message</button>
+        </form>
+    </div>
+</main>
+
+<footer><div class="footer-bottom"><p data-i18n="copyright">© 2025 Glamora. All rights reserved.</p><div class="payments">VISA <span>●●</span> PayPal <i class="fa-brands fa-apple"></i> Pay</div></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

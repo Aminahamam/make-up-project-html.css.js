@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - Glamora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-title="accountTitle">
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-spa"></i><span>Glamora<small data-i18n="tag">Makeup Store</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="index.html#categories" data-i18n="categories">Categories</a></li>
+            <li><a href="shop.html" data-i18n="products">Products</a></li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            <li><a href="faq.html" data-i18n="faq">FAQ</a></li>
+        </ul>
+        <div class="nav-right">
+            <select id="language" aria-label="Language">
+                <option value="en">EN</option>
+                <option value="fr">FR</option>
+                <option value="ar">AR</option>
+            </select>
+            <a class="search-link" href="shop.html#productSearch" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a class="account-link" href="account.html" aria-label="My Account" data-i18n-aria-label="accountTitle"><i class="fa-regular fa-user"></i></a>
+            <div class="cart"><a href="cart.html" aria-label="Shopping Cart" data-i18n-aria-label="cartTitle"><i class="fa-solid fa-cart-shopping"></i></a><span data-cart-count aria-live="polite">0</span></div>
+            <i class="fa-solid fa-bars menu" id="menu"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div>
+        <p class="subtitle" data-i18n="accountEyebrow">YOUR GLAMORA PROFILE</p>
+        <h1 data-i18n="accountTitle">My Account</h1>
+    </div>
+</section>
+
+<main class="account-container">
+    <p id="accountMessage" class="account-message" role="status" aria-live="polite"></p>
+
+    <section id="accountAccess" class="account-access-grid">
+        <form class="account-card account-form" id="accountLoginForm">
+            <h2 data-i18n="accountSignIn">Sign in</h2>
+            <p data-i18n="accountSignInDescription">Open a profile already saved in this browser using its email address.</p>
+            <label for="loginEmail" data-i18n="accountEmail">Email address</label>
+            <input id="loginEmail" name="email" type="email" autocomplete="email" data-i18n-placeholder="accountEmailPlaceholder" placeholder="Email address" required>
+            <button type="submit" class="btn" data-i18n="accountSignInButton">Sign in</button>
+        </form>
+
+        <form class="account-card account-form" id="accountRegisterForm">
+            <h2 data-i18n="accountCreate">Create a profile</h2>
+            <label for="registerName" data-i18n="accountName">Full name</label>
+            <input id="registerName" name="name" type="text" autocomplete="name" data-i18n-placeholder="accountNamePlaceholder" placeholder="Full name" required>
+            <label for="registerEmail" data-i18n="accountEmail">Email address</label>
+            <input id="registerEmail" name="email" type="email" autocomplete="email" data-i18n-placeholder="accountEmailPlaceholder" placeholder="Email address" required>
+            <button type="submit" class="btn" data-i18n="accountCreateButton">Create profile</button>
+        </form>
+    </section>
+
+    <section id="accountDashboard" class="account-dashboard" hidden>
+        <form class="account-card account-form" id="accountProfileForm">
+            <h2 data-i18n="accountProfileTitle">Your information</h2>
+            <label for="profileName" data-i18n="accountName">Full name</label>
+            <input id="profileName" name="name" type="text" autocomplete="name" required>
+            <label for="profileEmail" data-i18n="accountEmail">Email address</label>
+            <input id="profileEmail" name="email" type="email" autocomplete="email" required>
+            <button type="submit" class="btn" data-i18n="accountSaveProfile">Save information</button>
+            <button type="button" class="account-text-button" id="accountLogout" data-i18n="accountLogout">Sign out</button>
+        </form>
+
+        <section class="account-card account-form">
+            <h2 data-i18n="accountAddressTitle">Favorite addresses</h2>
+            <form id="accountAddressForm" class="account-form">
+                <label for="addressLine" data-i18n="addressPlaceholder">Delivery address</label>
+                <input id="addressLine" name="address" type="text" autocomplete="street-address" data-i18n-placeholder="addressPlaceholder" placeholder="Delivery address" required>
+                <label for="addressCity" data-i18n="cityPlaceholder">City</label>
+                <input id="addressCity" name="city" type="text" autocomplete="address-level2" data-i18n-placeholder="cityPlaceholder" placeholder="City" required>
+                <button type="submit" class="btn" data-i18n="accountAddAddress">Add address</button>
+            </form>
+            <ul id="accountAddresses" class="account-list"></ul>
+        </section>
+
+        <section class="account-card account-orders">
+            <h2 data-i18n="accountOrdersTitle">Previous orders</h2>
+            <ul id="accountOrdersList" class="account-list"></ul>
+        </section>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-bottom">
+        <p data-i18n="copyright">© 2025 Glamora. All rights reserved.</p>
+        <div class="payments">VISA <span>●●</span> PayPal <i class="fa-brands fa-apple"></i> Pay</div>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Glamora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-title="shopTitle">
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo"><i class="fa-solid fa-spa"></i><span>Glamora<small>Makeup Store</small></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="index.html#categories" data-i18n="categories">Categories</a></li>
+            <li><a class="active" href="shop.html" data-i18n="products">Products</a></li>
+            <li><a href="about.html" data-i18n="about">About</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+            <li><a href="faq.html" data-i18n="faq">FAQ</a></li>
+        </ul>
+        <div class="nav-right">
+            <select id="language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">AR</option></select>
+            <a class="search-link" href="shop.html#productSearch" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i></a><a class="account-link" href="account.html" aria-label="My Account" data-i18n-aria-label="accountTitle"><i class="fa-regular fa-user"></i></a>
+            <div class="cart"><a href="cart.html" aria-label="Shopping Cart" data-i18n-aria-label="cartTitle"><i class="fa-solid fa-cart-shopping"></i></a><span data-cart-count aria-live="polite">0</span></div>
+            <i class="fa-solid fa-bars menu" id="menu"></i>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div><p class="subtitle" data-i18n="collection">GLAMORA COLLECTION</p><h1 data-i18n="shopTitle">Shop Makeup</h1><p data-i18n="shopIntro">Discover your favorite beauty essentials.</p></div>
+</section>
+
+<main class="shop-page">
+    <div class="product-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" id="productSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Search products..." autocomplete="off">
+    </div>
+    <p id="searchNoResults" class="search-no-results" hidden data-i18n="noResults">No products found. Try another search.</p>
+    <div class="shop-grid">
+        <article class="product-card" data-search="velvet lipstick rouge à lèvres أحمر الشفاه"><img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" alt="Velvet lipstick"><h3 data-i18n="lipstickProduct">Velvet Lipstick</h3><p class="price">$18.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="lipstickProduct" data-price="18">Add to Cart</button></article>
+        <article class="product-card" data-search="silky foundation fond de teint كريم الأساس"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" alt="Face foundation"><h3 data-i18n="foundationProduct">Silky Foundation</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="foundationProduct" data-price="24">Add to Cart</button></article>
+        <article class="product-card" data-search="glow eyeshadow palette fard à paupières ظلال العيون"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600" alt="Eyeshadow palette"><h3 data-i18n="eyeshadowProduct">Glow Eyeshadow</h3><p class="price">$22.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="eyeshadowProduct" data-price="22">Add to Cart</button></article>
+        <article class="product-card" data-search="luxury brush set pinceaux فرش المكياج"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600" alt="Makeup brushes"><h3 data-i18n="brushesProduct">Luxury Brush Set</h3><p class="price">$30.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="brushesProduct" data-price="30">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-1.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-2.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-3.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-4.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-5.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-6.jfif" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card palette-card" data-search="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette palette à paupières ظلال العيون"><img src="images/ysl-couture-720-7.jpg" alt="Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette"><h3 data-i18n="yslPalette">Yves Saint Laurent Couture Mini Clutch Eyeshadow Palette</h3><p class="price">$24.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslPalette" data-price="24">Add to Cart</button></article>
+        <article class="product-card blush-card" data-search="YVES SAINT LAURENT Women's Make Me Blush fard à joues أحمر خدود"><img src="images/ysl-make-me-blush-1.jfif" alt="YVES SAINT LAURENT Women's Make Me Blush"><h3 data-i18n="yslMakeMeBlush">YVES SAINT LAURENT Women's Make Me Blush</h3><p class="price">$22.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslMakeMeBlush" data-price="22">Add to Cart</button></article>
+        <article class="product-card blush-card" data-search="YVES SAINT LAURENT Women's Make Me Blush fard à joues أحمر خدود"><img src="images/ysl-make-me-blush-2.jfif" alt="YVES SAINT LAURENT Women's Make Me Blush"><h3 data-i18n="yslMakeMeBlush">YVES SAINT LAURENT Women's Make Me Blush</h3><p class="price">$22.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslMakeMeBlush" data-price="22">Add to Cart</button></article>
+        <article class="product-card blush-card" data-search="YVES SAINT LAURENT Women's Make Me Blush fard à joues أحمر خدود"><img src="images/ysl-make-me-blush-3.jfif" alt="YVES SAINT LAURENT Women's Make Me Blush"><h3 data-i18n="yslMakeMeBlush">YVES SAINT LAURENT Women's Make Me Blush</h3><p class="price">$22.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslMakeMeBlush" data-price="22">Add to Cart</button></article>
+        <article class="product-card blush-card" data-search="YVES SAINT LAURENT Women's Make Me Blush fard à joues أحمر خدود"><img src="images/ysl-make-me-blush-4.jfif" alt="YVES SAINT LAURENT Women's Make Me Blush"><h3 data-i18n="yslMakeMeBlush">YVES SAINT LAURENT Women's Make Me Blush</h3><p class="price">$22.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslMakeMeBlush" data-price="22">Add to Cart</button></article>
+        <article class="product-card lipstick-card" data-search="Yves Saint Laurent lipstick rouge à lèvres أحمر الشفاه"><img src="images/ysl-lipstick-1.jfif" alt="Yves Saint Laurent Lipstick"><h3 data-i18n="yslLipstick">Yves Saint Laurent Lipstick</h3><p class="price">$18.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslLipstick" data-price="18">Add to Cart</button></article>
+        <article class="product-card lipstick-card" data-search="Yves Saint Laurent lipstick rouge à lèvres أحمر الشفاه"><img src="images/ysl-lipstick-2.jfif" alt="Yves Saint Laurent Lipstick"><h3 data-i18n="yslLipstick">Yves Saint Laurent Lipstick</h3><p class="price">$18.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslLipstick" data-price="18">Add to Cart</button></article>
+        <article class="product-card lipstick-card" data-search="Yves Saint Laurent lipstick rouge à lèvres أحمر الشفاه"><img src="images/ysl-lipstick-3.jfif" alt="Yves Saint Laurent Lipstick"><h3 data-i18n="yslLipstick">Yves Saint Laurent Lipstick</h3><p class="price">$18.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslLipstick" data-price="18">Add to Cart</button></article>
+        <article class="product-card lipstick-card" data-search="Yves Saint Laurent lipstick rouge à lèvres أحمر الشفاه"><img src="images/ysl-lipstick-4.jfif" alt="Yves Saint Laurent Lipstick"><h3 data-i18n="yslLipstick">Yves Saint Laurent Lipstick</h3><p class="price">$18.00</p><button class="btn add-to-cart" data-i18n="addToCart" data-product="yslLipstick" data-price="18">Add to Cart</button></article>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-bottom"><p data-i18n="copyright">© 2025 Glamora. All rights reserved.</p><div class="payments">VISA <span>●●</span> PayPal <i class="fa-brands fa-apple"></i> Pay</div></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
